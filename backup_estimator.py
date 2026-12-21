@@ -38,6 +38,9 @@ def main():
     else:
         print(f"Storage result: DOES NOT FIT; shortfall: {total_gb-available_gb:.3f} GB")
     print(f"Estimated transfer time: {seconds:.1f} seconds ({seconds/60:.2f} minutes)")
+    print(f"Estimated transfer time: {seconds:.1f} seconds ({seconds/60:.2f} minutes)")
+    if seconds >= 3600:
+        print("Long transfer warning: estimate is at least one hour.")
 
 if __name__ == "__main__":
     main()
