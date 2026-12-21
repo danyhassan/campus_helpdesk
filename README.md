@@ -13,6 +13,6 @@ A small fictional-data project for the CS-117 open-ended lab. It includes a stat
 
 See `report.md`. The database is created from `devices_clean.csv`; the raw starter file is retained for comparison. All names and records are fictional as required.
 
-## Evidence still to add
+## Evidence and completion notes
 
-Capture browser Network panel screenshots showing a successful page or stylesheet request (200) and a deliberately missing resource (404). Complete the GitHub branch/PR/classmate comment/merge and cloud share/revoke steps in `report.md`; these require your own account and classmate.
+Browser Network evidence is saved in `open_200.png` and `open_404.png`. The Google Drive view-only link was changed back to Restricted; see `report.md`. Pull request #1 was merged. A classmate review comment was not obtained; see the report for this remaining rubric limitation.
